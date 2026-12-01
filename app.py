@@ -76,13 +76,16 @@ def _sidebar():
         )
         st.markdown(
             "- **~0.44M parameters** · **1.67 MB** · ONNX, CPU-only (~1 ms/site)\n"
-            "- Evaluated on a **homology-controlled** (leakage-free) split\n"
-            "- Held-out **ROC-AUC ≈ 0.80**, **PR-AUC ≈ 0.80**\n"
-            "- Explanations via a faithful **occlusion (deletion) test**"
+            "- Evaluated on a **homology-controlled** split (30% identity clusters)\n"
+            "- Held-out **ROC-AUC 0.769**, **PR-AUC 0.765**, calibrated (**ECE 0.015**)\n"
+            "- Explanations validated by a **deletion (faithfulness) test**"
         )
         st.divider()
-        st.caption("From the LitePhospho thesis (first author).")
-        st.markdown("[Research repo & DOI](https://doi.org/10.5281/zenodo.21290440)")
+        st.caption(
+            "Md Karimul Islam, Mst Saima Rahman Mou, Md Rakibul Islam, Shamim Ahmad "
+            "(Varendra University)."
+        )
+        st.markdown("[Research repo & DOI](https://doi.org/10.5281/zenodo.21437725)")
         return st.slider("Decision threshold", 0.0, 1.0, 0.5, 0.05)
 
 
