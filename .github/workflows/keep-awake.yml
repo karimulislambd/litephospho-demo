@@ -7,6 +7,12 @@ on:
   schedule:
     - cron: "17 */8 * * *"
   workflow_dispatch:
+  # Also when the keep-awake files change, so a change is tested at once.
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/keep-awake.yml
+      - scripts/keep_awake.py
 
 permissions:
   contents: read
