@@ -82,8 +82,8 @@ def _sidebar():
         )
         st.divider()
         st.caption(
-            "Md Karimul Islam, Mst Saima Rahman Mou, Md Rakibul Islam, Shamim Ahmad "
-            "(Varendra University)."
+            "Md Karimul Islam, Shamim Ahmad, Mst Saima Rahman Mou, Md Rakibul Islam "
+            "(Varendra University) and Mohammad Ali Moni (The University of Queensland)."
         )
         st.markdown("[Research repo & DOI](https://doi.org/10.5281/zenodo.21437725)")
         return st.slider("Decision threshold", 0.0, 1.0, 0.5, 0.05)
